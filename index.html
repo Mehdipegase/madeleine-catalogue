@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Catalogue de vente - MCA Personnel</title>
+    <meta
+      name="description"
+      content="Catalogue de vente des lots personnels MCA avec références, dimensions et fiche produit."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="page-shell">
+      <header class="hero">
+        <div class="hero-copy">
+          <p class="eyebrow">MCA Personnel · Vente de lots</p>
+          <h1>Catalogue de vente prêt pour GitHub Pages</h1>
+          <p class="intro">
+            Une vitrine claire pour vendre les objets du lot Madeleine et des
+            lots personnels associés, avec les références, les dimensions et un
+            accès rapide aux fiches.
+          </p>
+
+          <div class="hero-actions">
+            <a class="button button-primary" href="#catalogue">Voir le catalogue</a>
+            <a class="button button-secondary" href="#sources">Voir les sources</a>
+          </div>
+
+          <dl class="stats" aria-label="Résumé du catalogue">
+            <div>
+              <dt>Produits</dt>
+              <dd id="stat-products">5</dd>
+            </div>
+            <div>
+              <dt>Lots</dt>
+              <dd id="stat-lots">2</dd>
+            </div>
+            <div>
+              <dt>Dimensions connues</dt>
+              <dd id="stat-dimensions">3</dd>
+            </div>
+          </dl>
+        </div>
+
+        <aside class="hero-panel">
+          <div class="panel-card panel-card-top">
+            <span class="panel-label">Point de départ</span>
+            <h2>Catalogue digital</h2>
+            <p>
+              L’objectif est de présenter chaque pièce avec une fiche lisible,
+              un visuel de remplacement et les mesures déjà relevées.
+            </p>
+          </div>
+          <div class="panel-card panel-card-bottom">
+            <span class="panel-label">État des visuels</span>
+            <p>
+              Les photos Drive n’ont pas encore été récupérées proprement pour
+              l’instant. Les cartes affichent donc un espace visuel prêt à
+              recevoir les images dès qu’on les aura.
+            </p>
+          </div>
+        </aside>
+      </header>
+
+      <main>
+        <section class="toolbar" aria-label="Recherche et filtres">
+          <label class="search">
+            <span>Rechercher</span>
+            <input
+              id="searchInput"
+              type="search"
+              placeholder="Référence, lot, dimension, mot-clé..."
+              autocomplete="off"
+            />
+          </label>
+
+          <div class="filters" id="filters" aria-label="Filtres par lot"></div>
+        </section>
+
+        <section id="catalogue" class="catalogue" aria-live="polite"></section>
+
+        <section class="sources" id="sources">
+          <div>
+            <h2>Sources récupérées dans Google Drive</h2>
+            <p>
+              Le catalogue a été reconstruit à partir du CSV de vente et des
+              fiches texte liées à chaque référence.
+            </p>
+          </div>
+
+          <ul class="source-list">
+            <li>CSV inventaire: 2026-06-05 - VENTE - MCA Personnel - Vente lots personnels.csv</li>
+            <li>Fiches texte: V16, V17, V18, V19, V20</li>
+            <li>Champs utiles extraits: lot, diamètre, longueur, numéro de lot</li>
+          </ul>
+        </section>
+      </main>
+    </div>
+
+    <template id="productCardTemplate">
+      <article class="product-card">
+        <div class="product-visual">
+          <div class="visual-placeholder">
+            <span class="visual-tag">Photo</span>
+            <strong class="visual-title">À associer</strong>
+            <span class="visual-subtitle"></span>
+          </div>
+        </div>
+
+        <div class="product-body">
+          <div class="product-head">
+            <p class="product-reference"></p>
+            <h3 class="product-title"></h3>
+          </div>
+
+          <p class="product-note"></p>
+
+          <div class="product-tags"></div>
+
+          <dl class="dimensions"></dl>
+
+          <div class="product-footer">
+            <a class="reference-link" target="_blank" rel="noreferrer">Fiche source</a>
+            <span class="status-pill"></span>
+          </div>
+        </div>
+      </article>
+    </template>
+
+    <script src="script.js"></script>
+  </body>
+</html>
