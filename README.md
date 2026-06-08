@@ -1,22 +1,25 @@
-# Catalogue de vente MCA Personnel
+# Catalogue Madeleine
 
-Site statique prêt pour GitHub Pages.
+Site catalogue statique pret pour une publication sur GitHub Pages.
 
-## Ce qui est inclus
+## Contenu
 
-- catalogue responsive
-- recherche par référence, lot et dimension
-- cartes produits avec emplacement photo
-- liens vers les fiches source Drive
+- page d'accueil elegante et responsive
+- recherche par reference, lot et dimension
+- cartes produit avec photos reelles
+- references produits et dimensions visibles rapidement
 
-## Données récupérées
+## Mise en ligne
 
-Le site a été construit à partir du fichier CSV de vente et des fiches texte
-des références `MV-20260601-0016` à `MV-20260601-0020`.
+Le projet contient un workflow GitHub Pages dans `.github/workflows/deploy-pages.yml`.
 
-## Publication GitHub Pages
+Une fois le depot GitHub cree :
 
-1. Pousser ce dossier dans un dépôt GitHub.
-2. Activer GitHub Pages sur la branche principale.
-3. Définir la racine du site sur `/` si le dépôt sert directement le site.
+1. envoyer ce dossier dans le depot
+2. ouvrir `Settings > Pages`
+3. choisir `GitHub Actions` comme source de publication
 
+## Important
+
+Ce site est prevu comme catalogue de presentation.
+Il ne gere pas le paiement en ligne.
